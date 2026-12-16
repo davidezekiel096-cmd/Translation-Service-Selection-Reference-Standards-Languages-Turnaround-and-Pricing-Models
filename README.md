@@ -1,0 +1,1 @@
+# Translation-Service-Selection-Reference-Standards-Languages-Turnaround-and-Pricing-Models
